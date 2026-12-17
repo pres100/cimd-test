@@ -1,0 +1,11 @@
+{
+  "client_id": "https://pres100.github.io/cimd-test/c3.json",
+  "client_name": "Test Client",
+  "client_uri": "https://pres100.github.io/cimd-test/",
+  "logo_uri": "https://pres100.github.io/cimd-test/logo.png",
+  "redirect_uris": ["https://example.com/cb", "http://localhost:6274/cb"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "read write"
+}
